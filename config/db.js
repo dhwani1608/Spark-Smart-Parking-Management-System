@@ -1,6 +1,6 @@
 import mongoose from 'mongoose';
 
-const MONGODB_URI = 'mongodb://localhost:27017/parking_lot_db';
+const MONGODB_URI = 'mongodb://localhost:27017';
 
 const options = {
     useNewUrlParser: true,
